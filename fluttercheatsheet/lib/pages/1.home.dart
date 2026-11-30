@@ -17,6 +17,7 @@ import '10.safeArea.dart';
 import '11.statefulWidget.dart';
 import '12.1.custom-stateful-widget-page.dart';
 import '13.conditionalRendering.dart';
+import '../14.userInput/14.1.textfield.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -231,6 +232,17 @@ class HomePage extends StatelessWidget {
                 );
               },
               child: const Text('Go to 13. Conditional Rendering'),
+            ),
+
+            // === 14.1. Textfield === //
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const TextFieldPage()),
+                );
+              },
+              child: const Text('Go to 14.1. Textfield'),
             ),
           ],
         ),
