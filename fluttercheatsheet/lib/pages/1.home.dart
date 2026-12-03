@@ -18,6 +18,7 @@ import '11.statefulWidget.dart';
 import '12.1.custom-stateful-widget-page.dart';
 import '13.conditionalRendering.dart';
 import '../14.userInput/14.1.textfield.dart';
+import '../14.userInput/14.2.checkboxes.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -243,6 +244,17 @@ class HomePage extends StatelessWidget {
                 );
               },
               child: const Text('Go to 14.1. Textfield'),
+            ),
+
+            // === 14.2. Checkbox === //
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const CheckboxPage()),
+                );
+              },
+              child: const Text('Go to 14.2. Checkbox'),
             ),
           ],
         ),
